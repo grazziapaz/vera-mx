@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #ffffff;
+  --stone: #f4f4f1;
+  --line: #e3e3de;
+  --ink: #141413;
+  --ink-2: #56564f;
+  --ink-3: #70706a;
+  --basalt: #1b1b19;
+  --patina: #0d6a51;
+  --patina-soft: #e4f0ea;
+  --amber: #8f5300;
+  --amber-soft: #fbf0dc;
+  --alert: #b42318;
+  --mint: #7fd1b0;
+  --background: #ffffff;
+  --foreground: #141413;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans), "Geist", sans-serif;
+  font-weight: 400;
+}
+
+button, input, select, textarea { font-family: inherit; }
+
+button { cursor: pointer; }
+
+::selection { background: #e4f0ea; }
+
+@keyframes vera-hint {
+  0% { box-shadow: 0 0 0 0 color-mix(in srgb, #0d6a51 50%, transparent); }
+  70% { box-shadow: 0 0 0 7px transparent; }
+  100% { box-shadow: 0 0 0 0 transparent; }
+}
+
+.tour-hint {
+  animation: vera-hint 1.8s ease-out infinite;
+}
